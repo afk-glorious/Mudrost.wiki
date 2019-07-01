@@ -7,4 +7,4 @@ This was initially intended as a more reliable, flexible and extendable replacem
 
 Important Links 
 - [Ideas]()
-- [Initial Plan](../The-Initial-Plan)
+- [Initial Plan](../wiki/The-Initial-Plan)
